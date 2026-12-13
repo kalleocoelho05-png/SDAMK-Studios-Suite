@@ -1,0 +1,19 @@
+# Build e Eclipse
+target/
+bin/
+.classpath
+.project
+.settings/
+*.log
+
+# Empacotamento Windows (.exe / .msi)
+dist/
+installer/
+
+# Segredos locais (NUNCA subir para o GitHub!)
+db.properties
+app-secrets.properties
+
+# Arquivos temporarios do sistema operacional
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+db.properties
+app-secrets.properties
+target/
+bin/
+.settings/
+.classpath
+.project
+*.class
+*.exe
+*.msi
+*.jar
